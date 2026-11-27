@@ -6,8 +6,6 @@
 
 A public library with both of its sides, built with Vue 3.5, TypeScript, Vite 6 and Tailwind CSS v4: the catalogue where a reader searches and reserves, and the desk where the librarian lends, takes books back and moves the queue. The vocabulary is the library's own — a **work** is the bibliographic record, a **copy** is the physical object with its own accession number and condition, so availability is counted from the copies on the shelf and never read from a stored flag. Loan periods come from the reader's profile (student 7 days, faculty 21, community 14) and the screen says which rule applied. A renewal is refused when the work has a queue, and it says how many readers are waiting. The fine is derived on the spot — days late × rate, capped at the replacement value, waived for exempt profiles — and shown line by line, never stored as an amount. When a copy comes back, the first hold in the queue becomes "ready for pickup" for a few days; miss it and it expires and the next reader is called. Sixty works, a hundred and forty-four copies, forty-five readers and two hundred and twenty loans ship as seed data, persisted to `localStorage`, so nothing needs a backend.
 
-Live preview: https://template.dev.br/preview/library-vue3/
-
 ## Pages included
 
 17 screens, covering the public site and the authenticated area:
@@ -106,11 +104,7 @@ The same system exists in five stacks, all sharing the screens and the visual id
 - Laravel 11 + Blade: https://github.com/danilo62x/library-laravel
 - Static HTML: https://github.com/danilo62x/library-html
 
-The full catalog of free and paid templates is at https://template.dev.br
-
-## Support this project
-
-This template is free and MIT licensed. If it saves you time, you can support the work with a donation at https://template.dev.br/doar?template=library-vue3
+More free templates (admin dashboards, vertical systems and Flutter apps): https://github.com/danilo62x?tab=repositories
 
 ## License
 

@@ -6,8 +6,6 @@
 
 Uma biblioteca pública com os dois lados, feita em Vue 3.5, TypeScript, Vite 6 e Tailwind CSS v4: o acervo onde o leitor busca e reserva, e o balcão onde o bibliotecário empresta, recebe de volta e faz a fila andar. O vocabulário é o da biblioteca — a **obra** é a ficha bibliográfica, o **exemplar** é o objeto físico, com número de tombo e situação própria, então a disponibilidade é contada dos exemplares na estante e nunca lida de um campo gravado. O prazo sai do perfil do leitor (aluno 7 dias, professor 21, comunidade 14) e a tela diz qual regra aplicou. A renovação é recusada quando a obra tem fila, dizendo quantos leitores estão esperando. A multa é derivada na hora — dias de atraso × valor/dia, com teto no valor de reposição e isenção para o perfil que a tiver — e mostrada linha a linha, nunca gravada como valor. Quando um exemplar volta, a primeira reserva da fila vira "disponível para retirada" por alguns dias; passou do prazo, expira e a próxima é chamada. Sessenta obras, cento e quarenta e quatro exemplares, quarenta e cinco leitores e duzentos e vinte empréstimos vêm como dados de exemplo, persistidos em `localStorage`, sem backend nenhum.
 
-Prévia ao vivo: https://template.dev.br/preview/library-vue3/
-
 ## Telas incluídas
 
 17 telas, cobrindo o site público e a área autenticada:
@@ -106,11 +104,7 @@ O mesmo sistema existe em cinco tecnologias, com as mesmas telas e a mesma ident
 - Laravel 11 + Blade: https://github.com/danilo62x/library-laravel
 - HTML estático: https://github.com/danilo62x/library-html
 
-O catálogo completo, de templates grátis e pagos, está em https://template.dev.br
-
-## Apoie este projeto
-
-Este template é gratuito e licenciado sob MIT. Se ele te poupou tempo, você pode apoiar o trabalho com uma doação em https://template.dev.br/doar?template=library-vue3
+Mais templates gratuitos (painéis admin, sistemas por segmento e apps Flutter): https://github.com/danilo62x?tab=repositories
 
 ## Licença
 
